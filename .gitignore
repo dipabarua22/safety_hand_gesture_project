@@ -1,0 +1,22 @@
+# virtual env
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# pipeline data/output
+ml_pipeline/data/
+ml_pipeline/outputs/
+
+# model files
+*.keras
+*.h5
+*.tflite
+
+# logs
+*.log
+
+# vscode
+.vscode/
